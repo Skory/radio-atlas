@@ -1,0 +1,13 @@
+.build/
+.swiftpm/
+original/
+dist/
+decisions.tsv
+REFERENCE_ANALYSIS.md
+IMPLEMENTATION_PLAN.md
+PROGRESS.md
+raycast-extension/node_modules/
+raycast-extension/dist/
+raycast-extension/raycast-env.d.ts
+*.xcuserdata
+.DS_Store

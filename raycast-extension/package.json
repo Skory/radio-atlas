@@ -1,0 +1,72 @@
+{
+  "$schema": "https://www.raycast.com/schemas/extension.json",
+  "name": "radio-atlas",
+  "title": "Radio Atlas",
+  "description": "Search liked and recent Radio Atlas stations and control playback fast from Raycast.",
+  "icon": "command-icon.png",
+  "author": "Skory",
+  "categories": [
+    "Media"
+  ],
+  "license": "MIT",
+  "platforms": [
+    "macOS"
+  ],
+  "commands": [
+    {
+      "name": "search-stations",
+      "title": "Search Liked & Recent Stations",
+      "description": "Search your favorite and recently played Radio Atlas stations and play immediately",
+      "mode": "view"
+    },
+    {
+      "name": "toggle-playback",
+      "title": "Play / Pause Radio Atlas",
+      "description": "Start, pause, or resume the most recent Radio Atlas station",
+      "mode": "no-view"
+    },
+    {
+      "name": "stop-playback",
+      "title": "Stop Radio Atlas",
+      "description": "Stop Radio Atlas playback immediately",
+      "mode": "no-view"
+    },
+    {
+      "name": "tune-random",
+      "title": "Tune Random Radio Station",
+      "description": "Tune a random live station in Radio Atlas",
+      "mode": "no-view"
+    },
+    {
+      "name": "next-station",
+      "title": "Next Radio Station",
+      "description": "Skip to the next station in the Radio Atlas queue",
+      "mode": "no-view"
+    },
+    {
+      "name": "previous-station",
+      "title": "Previous Radio Station",
+      "description": "Go to the previous station in the Radio Atlas queue",
+      "mode": "no-view"
+    },
+    {
+      "name": "now-playing",
+      "title": "Now Playing in Radio Atlas",
+      "description": "Show the current Radio Atlas station and copy the live track title",
+      "mode": "no-view"
+    }
+  ],
+  "dependencies": {
+    "@raycast/api": "^1.86.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "@types/react": "^19.0.0",
+    "typescript": "^5.7.0"
+  },
+  "scripts": {
+    "build": "ray build -e dist",
+    "dev": "ray develop",
+    "typecheck": "tsc --noEmit"
+  }
+}

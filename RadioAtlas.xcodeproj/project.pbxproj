@@ -1,0 +1,519 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		E726BED64E87ACB5CB9971EC /* GlobeMath.swift */ = {isa = PBXBuildFile; fileRef = 4DA7A6163CA351A24BA6D903 /* GlobeMath.swift */; };
+		D68CE4A900584B6607153966 /* AutomationCommand.swift */ = {isa = PBXBuildFile; fileRef = DCA0D4DF8EE0C0FE01D87F28 /* AutomationCommand.swift */; };
+		8409131DD3774DA339A0E89D /* CountryGeometry.swift */ = {isa = PBXBuildFile; fileRef = AE693F327C9071581C77A132 /* CountryGeometry.swift */; };
+		D58E09E958494975988B0DB4 /* PersistedState.swift */ = {isa = PBXBuildFile; fileRef = 4C93AE8884F7BA8E2659A41C /* PersistedState.swift */; };
+		0B996E279BB5A379C2621CFE /* PlaybackModels.swift */ = {isa = PBXBuildFile; fileRef = DBB5D75A544472B9E7C1036F /* PlaybackModels.swift */; };
+		421EDD43A1A76B368DBC1393 /* Station.swift */ = {isa = PBXBuildFile; fileRef = F48007ECE13FB536259B8565 /* Station.swift */; };
+		AA8DABAFAF679E699B14078B /* TrackMetadata.swift */ = {isa = PBXBuildFile; fileRef = C4F88468991388156442E299 /* TrackMetadata.swift */; };
+		539CBD1FFF7E6EFD5CBCF1D5 /* DestinationValidator.swift */ = {isa = PBXBuildFile; fileRef = 75919A3A12034107F470533B /* DestinationValidator.swift */; };
+		EB4AAD85C69230FF1117855F /* RadioBrowserClient.swift */ = {isa = PBXBuildFile; fileRef = 4C209DB52C9C5291203BA4A2 /* RadioBrowserClient.swift */; };
+		1300F1575E7AAF392420A796 /* StationCache.swift */ = {isa = PBXBuildFile; fileRef = 0E0A1D9863B08C82809A5F51 /* StationCache.swift */; };
+		4FE65CA2FAB0A3907E844403 /* StreamURLResolver.swift */ = {isa = PBXBuildFile; fileRef = F7C524B797E7690AC171CC16 /* StreamURLResolver.swift */; };
+		33DB84249A99F7E7199F3E84 /* StateStore.swift */ = {isa = PBXBuildFile; fileRef = C62DED7222D43BEC6D71CEB3 /* StateStore.swift */; };
+		EF7FAED7AA9423E40E3050CD /* AudioPlaybackController.swift */ = {isa = PBXBuildFile; fileRef = 3E78C917366AF2765FAC7CDE /* AudioPlaybackController.swift */; };
+		97C09818FCAF93FAD6452E52 /* AudioRoutingManager.swift */ = {isa = PBXBuildFile; fileRef = 2F61AE0204BC09694FA660AC /* AudioRoutingManager.swift */; };
+		F42B8237D692308BDDE762DF /* AppDelegate.swift */ = {isa = PBXBuildFile; fileRef = B791F0724ADA80032CC85294 /* AppDelegate.swift */; };
+		BB652B03A9EF626B962834E3 /* AppStore.swift */ = {isa = PBXBuildFile; fileRef = D6E6BA06A96EFDF3508751B2 /* AppStore.swift */; };
+		D492A1D0D9C29052E7FB9D17 /* GlobalHotkeyManager.swift */ = {isa = PBXBuildFile; fileRef = F7C35A794042AE804E7EF831 /* GlobalHotkeyManager.swift */; };
+		2EC309DEF27F03D84D1529B6 /* RadioAtlasApp.swift */ = {isa = PBXBuildFile; fileRef = C02B3E462FC784067F31706F /* RadioAtlasApp.swift */; };
+		9D37A90B1171F17157523C32 /* GlobeTextureRenderer.swift */ = {isa = PBXBuildFile; fileRef = 5780717BEEA09D0B8FEF1AAB /* GlobeTextureRenderer.swift */; };
+		FFC921D2ADE02EFDC1CEF374 /* SceneKitGlobeView.swift */ = {isa = PBXBuildFile; fileRef = D5408CB11522D6FC484D87AD /* SceneKitGlobeView.swift */; };
+		0B2BBE9C8813130186B4E5B0 /* AirPlayPickerView.swift */ = {isa = PBXBuildFile; fileRef = C67DD58C3318232FF4BF8D8D /* AirPlayPickerView.swift */; };
+		3B9759D623824E1B98FA8AFE /* ControlsHelpView.swift */ = {isa = PBXBuildFile; fileRef = 6995289415059775C9F8DFBC /* ControlsHelpView.swift */; };
+		7AC65E1D3C1AE9B1E05AE300 /* MainView.swift */ = {isa = PBXBuildFile; fileRef = A84CCBDDA4C4412DC74B968B /* MainView.swift */; };
+		77C1922A5F979E8039349B07 /* MiniPlayerView.swift */ = {isa = PBXBuildFile; fileRef = C1009B386AE38B5F31CA1D13 /* MiniPlayerView.swift */; };
+		119777EBF6AECBF66EF1AEA7 /* PlayerPanelView.swift */ = {isa = PBXBuildFile; fileRef = 2702E8D25B0633CAB5C09C59 /* PlayerPanelView.swift */; };
+		CD87A6E1423B6B9436832B3F /* SettingsView.swift */ = {isa = PBXBuildFile; fileRef = E2E77718103EF8AFE2621ED6 /* SettingsView.swift */; };
+		F4914458833CEC02ECDCEA1E /* SidebarView.swift */ = {isa = PBXBuildFile; fileRef = 1FE2E0B181A1F348CFA78815 /* SidebarView.swift */; };
+		21B51F2F2FE6DDB15CBAD54B /* Theme.swift */ = {isa = PBXBuildFile; fileRef = D30B50DE5AF5F25333F2D2EA /* Theme.swift */; };
+		1C784A6FC877A85F5DEEBB52 /* GlobeMathTests.swift */ = {isa = PBXBuildFile; fileRef = 1A10DACE26FD5A5ABBDA206F /* GlobeMathTests.swift */; };
+		8828589B7493487279D796FE /* PlaybackAndCacheTests.swift */ = {isa = PBXBuildFile; fileRef = E22B79B772C2B6A36C762737 /* PlaybackAndCacheTests.swift */; };
+		31FD8D105445BF0F5BDE057F /* RadioBrowserTests.swift */ = {isa = PBXBuildFile; fileRef = CB931DD456939E5459C5D2E1 /* RadioBrowserTests.swift */; };
+		AF69D8A3D6FA3D2B6F713EFD /* StateAndQueueTests.swift */ = {isa = PBXBuildFile; fileRef = 346C71E7FEBB648F302B4102 /* StateAndQueueTests.swift */; };
+		0F8E8DA92BA7D69D438C7D82 /* StreamResolverAndValidatorTests.swift */ = {isa = PBXBuildFile; fileRef = 7CA9D53026791A0F1D168C9E /* StreamResolverAndValidatorTests.swift */; };
+		D17BFEF95FB52B8F2DD0AB1E /* countries.json */ = {isa = PBXBuildFile; fileRef = 28D5A8BB2E3687AC90F4FF18 /* countries.json */; };
+		53573F3DC5A4800C3A274298 /* country-search.json */ = {isa = PBXBuildFile; fileRef = 70105F4AF3FDE649EBA65352 /* country-search.json */; };
+		172658DB9637575DBE91114C /* NOTICE.md */ = {isa = PBXBuildFile; fileRef = 6FDC14A4A0E8907C65C5FA65 /* NOTICE.md */; };
+		26DE17CED21F8C10CEF84FFF /* LICENSE */ = {isa = PBXBuildFile; fileRef = B0D541F13BD08DAB33961906 /* LICENSE */; };
+		F85DC0409D4B599E946C0965 /* libRadioAtlasCore.a in Frameworks */ = {isa = PBXBuildFile; fileRef = A4959975220FB191398AF269 /* libRadioAtlasCore.a */; };
+		E9B2A3DFEE36621AEA71463F /* libRadioAtlasCore.a in Frameworks */ = {isa = PBXBuildFile; fileRef = A4959975220FB191398AF269 /* libRadioAtlasCore.a */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		3EAD106BFB7EB0702A7ADAA9 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 111162165FAAEFC4FC7E8A7B /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 40CCE59A42757DFEF4651F66;
+			remoteInfo = RadioAtlasCore;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		4DA7A6163CA351A24BA6D903 /* GlobeMath.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "GlobeMath.swift"; path = "Sources/RadioAtlasCore/Globe/GlobeMath.swift"; sourceTree = SOURCE_ROOT; };
+		DCA0D4DF8EE0C0FE01D87F28 /* AutomationCommand.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "AutomationCommand.swift"; path = "Sources/RadioAtlasCore/Models/AutomationCommand.swift"; sourceTree = SOURCE_ROOT; };
+		AE693F327C9071581C77A132 /* CountryGeometry.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "CountryGeometry.swift"; path = "Sources/RadioAtlasCore/Models/CountryGeometry.swift"; sourceTree = SOURCE_ROOT; };
+		4C93AE8884F7BA8E2659A41C /* PersistedState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "PersistedState.swift"; path = "Sources/RadioAtlasCore/Models/PersistedState.swift"; sourceTree = SOURCE_ROOT; };
+		DBB5D75A544472B9E7C1036F /* PlaybackModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "PlaybackModels.swift"; path = "Sources/RadioAtlasCore/Models/PlaybackModels.swift"; sourceTree = SOURCE_ROOT; };
+		F48007ECE13FB536259B8565 /* Station.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "Station.swift"; path = "Sources/RadioAtlasCore/Models/Station.swift"; sourceTree = SOURCE_ROOT; };
+		C4F88468991388156442E299 /* TrackMetadata.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "TrackMetadata.swift"; path = "Sources/RadioAtlasCore/Models/TrackMetadata.swift"; sourceTree = SOURCE_ROOT; };
+		75919A3A12034107F470533B /* DestinationValidator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "DestinationValidator.swift"; path = "Sources/RadioAtlasCore/Networking/DestinationValidator.swift"; sourceTree = SOURCE_ROOT; };
+		4C209DB52C9C5291203BA4A2 /* RadioBrowserClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "RadioBrowserClient.swift"; path = "Sources/RadioAtlasCore/Networking/RadioBrowserClient.swift"; sourceTree = SOURCE_ROOT; };
+		0E0A1D9863B08C82809A5F51 /* StationCache.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "StationCache.swift"; path = "Sources/RadioAtlasCore/Networking/StationCache.swift"; sourceTree = SOURCE_ROOT; };
+		F7C524B797E7690AC171CC16 /* StreamURLResolver.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "StreamURLResolver.swift"; path = "Sources/RadioAtlasCore/Networking/StreamURLResolver.swift"; sourceTree = SOURCE_ROOT; };
+		C62DED7222D43BEC6D71CEB3 /* StateStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "StateStore.swift"; path = "Sources/RadioAtlasCore/Persistence/StateStore.swift"; sourceTree = SOURCE_ROOT; };
+		3E78C917366AF2765FAC7CDE /* AudioPlaybackController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "AudioPlaybackController.swift"; path = "Sources/RadioAtlasCore/Playback/AudioPlaybackController.swift"; sourceTree = SOURCE_ROOT; };
+		2F61AE0204BC09694FA660AC /* AudioRoutingManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "AudioRoutingManager.swift"; path = "Sources/RadioAtlasCore/Playback/AudioRoutingManager.swift"; sourceTree = SOURCE_ROOT; };
+		B791F0724ADA80032CC85294 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "AppDelegate.swift"; path = "Sources/RadioAtlasApp/App/AppDelegate.swift"; sourceTree = SOURCE_ROOT; };
+		D6E6BA06A96EFDF3508751B2 /* AppStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "AppStore.swift"; path = "Sources/RadioAtlasApp/App/AppStore.swift"; sourceTree = SOURCE_ROOT; };
+		F7C35A794042AE804E7EF831 /* GlobalHotkeyManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "GlobalHotkeyManager.swift"; path = "Sources/RadioAtlasApp/App/GlobalHotkeyManager.swift"; sourceTree = SOURCE_ROOT; };
+		C02B3E462FC784067F31706F /* RadioAtlasApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "RadioAtlasApp.swift"; path = "Sources/RadioAtlasApp/App/RadioAtlasApp.swift"; sourceTree = SOURCE_ROOT; };
+		5780717BEEA09D0B8FEF1AAB /* GlobeTextureRenderer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "GlobeTextureRenderer.swift"; path = "Sources/RadioAtlasApp/Globe/GlobeTextureRenderer.swift"; sourceTree = SOURCE_ROOT; };
+		D5408CB11522D6FC484D87AD /* SceneKitGlobeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "SceneKitGlobeView.swift"; path = "Sources/RadioAtlasApp/Globe/SceneKitGlobeView.swift"; sourceTree = SOURCE_ROOT; };
+		C67DD58C3318232FF4BF8D8D /* AirPlayPickerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "AirPlayPickerView.swift"; path = "Sources/RadioAtlasApp/UI/AirPlayPickerView.swift"; sourceTree = SOURCE_ROOT; };
+		6995289415059775C9F8DFBC /* ControlsHelpView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "ControlsHelpView.swift"; path = "Sources/RadioAtlasApp/UI/ControlsHelpView.swift"; sourceTree = SOURCE_ROOT; };
+		A84CCBDDA4C4412DC74B968B /* MainView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "MainView.swift"; path = "Sources/RadioAtlasApp/UI/MainView.swift"; sourceTree = SOURCE_ROOT; };
+		C1009B386AE38B5F31CA1D13 /* MiniPlayerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "MiniPlayerView.swift"; path = "Sources/RadioAtlasApp/UI/MiniPlayerView.swift"; sourceTree = SOURCE_ROOT; };
+		2702E8D25B0633CAB5C09C59 /* PlayerPanelView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "PlayerPanelView.swift"; path = "Sources/RadioAtlasApp/UI/PlayerPanelView.swift"; sourceTree = SOURCE_ROOT; };
+		E2E77718103EF8AFE2621ED6 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "SettingsView.swift"; path = "Sources/RadioAtlasApp/UI/SettingsView.swift"; sourceTree = SOURCE_ROOT; };
+		1FE2E0B181A1F348CFA78815 /* SidebarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "SidebarView.swift"; path = "Sources/RadioAtlasApp/UI/SidebarView.swift"; sourceTree = SOURCE_ROOT; };
+		D30B50DE5AF5F25333F2D2EA /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "Theme.swift"; path = "Sources/RadioAtlasApp/UI/Theme.swift"; sourceTree = SOURCE_ROOT; };
+		1A10DACE26FD5A5ABBDA206F /* GlobeMathTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "GlobeMathTests.swift"; path = "Tests/RadioAtlasCoreTests/GlobeMathTests.swift"; sourceTree = SOURCE_ROOT; };
+		E22B79B772C2B6A36C762737 /* PlaybackAndCacheTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "PlaybackAndCacheTests.swift"; path = "Tests/RadioAtlasCoreTests/PlaybackAndCacheTests.swift"; sourceTree = SOURCE_ROOT; };
+		CB931DD456939E5459C5D2E1 /* RadioBrowserTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "RadioBrowserTests.swift"; path = "Tests/RadioAtlasCoreTests/RadioBrowserTests.swift"; sourceTree = SOURCE_ROOT; };
+		346C71E7FEBB648F302B4102 /* StateAndQueueTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "StateAndQueueTests.swift"; path = "Tests/RadioAtlasCoreTests/StateAndQueueTests.swift"; sourceTree = SOURCE_ROOT; };
+		7CA9D53026791A0F1D168C9E /* StreamResolverAndValidatorTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "StreamResolverAndValidatorTests.swift"; path = "Tests/RadioAtlasCoreTests/StreamResolverAndValidatorTests.swift"; sourceTree = SOURCE_ROOT; };
+		28D5A8BB2E3687AC90F4FF18 /* countries.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; name = "countries.json"; path = "Sources/RadioAtlasCore/Resources/countries.json"; sourceTree = SOURCE_ROOT; };
+		70105F4AF3FDE649EBA65352 /* country-search.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; name = "country-search.json"; path = "Sources/RadioAtlasCore/Resources/country-search.json"; sourceTree = SOURCE_ROOT; };
+		6FDC14A4A0E8907C65C5FA65 /* NOTICE.md */ = {isa = PBXFileReference; lastKnownFileType = text; name = "NOTICE.md"; path = "Sources/RadioAtlasCore/Resources/NOTICE.md"; sourceTree = SOURCE_ROOT; };
+		B0D541F13BD08DAB33961906 /* LICENSE */ = {isa = PBXFileReference; lastKnownFileType = text; name = "LICENSE"; path = "Sources/RadioAtlasCore/Resources/LICENSE"; sourceTree = SOURCE_ROOT; };
+		A4959975220FB191398AF269 /* libRadioAtlasCore.a */ = {isa = PBXFileReference; explicitFileType = archive.ar; includeInIndex = 0; path = libRadioAtlasCore.a; sourceTree = BUILT_PRODUCTS_DIR; };
+		BB34051A325F9BB9EB061609 /* RadioAtlas.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = RadioAtlas.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		3CBC8069EC9499E62E5B58B8 /* RadioAtlasCoreTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = RadioAtlasCoreTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		560EE7B1F7DE6BE3C88A938E /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F85DC0409D4B599E946C0965 /* libRadioAtlasCore.a in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		46C19144A147FADE07190DED /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E9B2A3DFEE36621AEA71463F /* libRadioAtlasCore.a in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		7E0C02DD9B2278809F9FE77C = {
+			isa = PBXGroup;
+			children = (
+				1535FCCE924DA5FF09959108 /* RadioAtlasCore */,
+				54E9ED19C74CE0E570696153 /* RadioAtlasApp */,
+				9222F3DCCE1F56F6EB59F0B4 /* Resources */,
+				0D6EE6520C3D460B15F51EDA /* RadioAtlasCoreTests */,
+				FABD061295A0708A1C0D2CC9 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		1535FCCE924DA5FF09959108 /* RadioAtlasCore */ = {
+			isa = PBXGroup;
+			children = (
+				4DA7A6163CA351A24BA6D903 /* GlobeMath.swift */,
+				DCA0D4DF8EE0C0FE01D87F28 /* AutomationCommand.swift */,
+				AE693F327C9071581C77A132 /* CountryGeometry.swift */,
+				4C93AE8884F7BA8E2659A41C /* PersistedState.swift */,
+				DBB5D75A544472B9E7C1036F /* PlaybackModels.swift */,
+				F48007ECE13FB536259B8565 /* Station.swift */,
+				C4F88468991388156442E299 /* TrackMetadata.swift */,
+				75919A3A12034107F470533B /* DestinationValidator.swift */,
+				4C209DB52C9C5291203BA4A2 /* RadioBrowserClient.swift */,
+				0E0A1D9863B08C82809A5F51 /* StationCache.swift */,
+				F7C524B797E7690AC171CC16 /* StreamURLResolver.swift */,
+				C62DED7222D43BEC6D71CEB3 /* StateStore.swift */,
+				3E78C917366AF2765FAC7CDE /* AudioPlaybackController.swift */,
+				2F61AE0204BC09694FA660AC /* AudioRoutingManager.swift */,
+			);
+			name = RadioAtlasCore;
+			sourceTree = "<group>";
+		};
+		54E9ED19C74CE0E570696153 /* RadioAtlasApp */ = {
+			isa = PBXGroup;
+			children = (
+				B791F0724ADA80032CC85294 /* AppDelegate.swift */,
+				D6E6BA06A96EFDF3508751B2 /* AppStore.swift */,
+				F7C35A794042AE804E7EF831 /* GlobalHotkeyManager.swift */,
+				C02B3E462FC784067F31706F /* RadioAtlasApp.swift */,
+				5780717BEEA09D0B8FEF1AAB /* GlobeTextureRenderer.swift */,
+				D5408CB11522D6FC484D87AD /* SceneKitGlobeView.swift */,
+				C67DD58C3318232FF4BF8D8D /* AirPlayPickerView.swift */,
+				6995289415059775C9F8DFBC /* ControlsHelpView.swift */,
+				A84CCBDDA4C4412DC74B968B /* MainView.swift */,
+				C1009B386AE38B5F31CA1D13 /* MiniPlayerView.swift */,
+				2702E8D25B0633CAB5C09C59 /* PlayerPanelView.swift */,
+				E2E77718103EF8AFE2621ED6 /* SettingsView.swift */,
+				1FE2E0B181A1F348CFA78815 /* SidebarView.swift */,
+				D30B50DE5AF5F25333F2D2EA /* Theme.swift */,
+			);
+			name = RadioAtlasApp;
+			sourceTree = "<group>";
+		};
+		9222F3DCCE1F56F6EB59F0B4 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				28D5A8BB2E3687AC90F4FF18 /* countries.json */,
+				70105F4AF3FDE649EBA65352 /* country-search.json */,
+				6FDC14A4A0E8907C65C5FA65 /* NOTICE.md */,
+				B0D541F13BD08DAB33961906 /* LICENSE */,
+			);
+			name = Resources;
+			sourceTree = "<group>";
+		};
+		0D6EE6520C3D460B15F51EDA /* RadioAtlasCoreTests */ = {
+			isa = PBXGroup;
+			children = (
+				1A10DACE26FD5A5ABBDA206F /* GlobeMathTests.swift */,
+				E22B79B772C2B6A36C762737 /* PlaybackAndCacheTests.swift */,
+				CB931DD456939E5459C5D2E1 /* RadioBrowserTests.swift */,
+				346C71E7FEBB648F302B4102 /* StateAndQueueTests.swift */,
+				7CA9D53026791A0F1D168C9E /* StreamResolverAndValidatorTests.swift */,
+			);
+			name = RadioAtlasCoreTests;
+			sourceTree = "<group>";
+		};
+		FABD061295A0708A1C0D2CC9 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				A4959975220FB191398AF269 /* libRadioAtlasCore.a */,
+				BB34051A325F9BB9EB061609 /* RadioAtlas.app */,
+				3CBC8069EC9499E62E5B58B8 /* RadioAtlasCoreTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		40CCE59A42757DFEF4651F66 /* RadioAtlasCore */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 8BC593850C5BF6CDAA9E0D35;
+			buildPhases = (
+				414C6C65FE6D1D96BAF1DB57 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = RadioAtlasCore;
+			productName = RadioAtlasCore;
+			productReference = A4959975220FB191398AF269 /* libRadioAtlasCore.a */;
+			productType = "com.apple.product-type.library.static";
+		};
+		3A9ACF528A721B0E2353298C /* RadioAtlas */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = E65D2217562CB2681441CBC5;
+			buildPhases = (
+				AFA6B43D4F0F3E1FE5E1833F /* Sources */,
+				560EE7B1F7DE6BE3C88A938E /* Frameworks */,
+				FD5F77B3292D6D0CE8DA8884 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				E5914468A7AE3F814886A562 /* PBXTargetDependency */,
+			);
+			name = RadioAtlas;
+			productName = RadioAtlas;
+			productReference = BB34051A325F9BB9EB061609 /* RadioAtlas.app */;
+			productType = "com.apple.product-type.application";
+		};
+		DF975BEBD2A79F50A1F708D9 /* RadioAtlasCoreTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = B23D5772FB314F483F6C7DD9;
+			buildPhases = (
+				295E5C87B91BC7E83A4334F9 /* Sources */,
+				46C19144A147FADE07190DED /* Frameworks */,
+				1F63570D925222DEEAA3CA69 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				398C94EC8C797875BEF3211A /* PBXTargetDependency */,
+			);
+			name = RadioAtlasCoreTests;
+			productName = RadioAtlasCoreTests;
+			productReference = 3CBC8069EC9499E62E5B58B8 /* RadioAtlasCoreTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		111162165FAAEFC4FC7E8A7B /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+			};
+			buildConfigurationList = 6808E3E4D449DB4273C5B09E;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+			);
+			mainGroup = 7E0C02DD9B2278809F9FE77C;
+			productRefGroup = FABD061295A0708A1C0D2CC9 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				3A9ACF528A721B0E2353298C /* RadioAtlas */,
+				40CCE59A42757DFEF4651F66 /* RadioAtlasCore */,
+				DF975BEBD2A79F50A1F708D9 /* RadioAtlasCoreTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		FD5F77B3292D6D0CE8DA8884 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D17BFEF95FB52B8F2DD0AB1E /* countries.json */,
+				53573F3DC5A4800C3A274298 /* country-search.json */,
+				172658DB9637575DBE91114C /* NOTICE.md */,
+				26DE17CED21F8C10CEF84FFF /* LICENSE */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		1F63570D925222DEEAA3CA69 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D17BFEF95FB52B8F2DD0AB1E /* countries.json */,
+				53573F3DC5A4800C3A274298 /* country-search.json */,
+				172658DB9637575DBE91114C /* NOTICE.md */,
+				26DE17CED21F8C10CEF84FFF /* LICENSE */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		414C6C65FE6D1D96BAF1DB57 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E726BED64E87ACB5CB9971EC /* GlobeMath.swift */,
+				D68CE4A900584B6607153966 /* AutomationCommand.swift */,
+				8409131DD3774DA339A0E89D /* CountryGeometry.swift */,
+				D58E09E958494975988B0DB4 /* PersistedState.swift */,
+				0B996E279BB5A379C2621CFE /* PlaybackModels.swift */,
+				421EDD43A1A76B368DBC1393 /* Station.swift */,
+				AA8DABAFAF679E699B14078B /* TrackMetadata.swift */,
+				539CBD1FFF7E6EFD5CBCF1D5 /* DestinationValidator.swift */,
+				EB4AAD85C69230FF1117855F /* RadioBrowserClient.swift */,
+				1300F1575E7AAF392420A796 /* StationCache.swift */,
+				4FE65CA2FAB0A3907E844403 /* StreamURLResolver.swift */,
+				33DB84249A99F7E7199F3E84 /* StateStore.swift */,
+				EF7FAED7AA9423E40E3050CD /* AudioPlaybackController.swift */,
+				97C09818FCAF93FAD6452E52 /* AudioRoutingManager.swift */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AFA6B43D4F0F3E1FE5E1833F /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F42B8237D692308BDDE762DF /* AppDelegate.swift */,
+				BB652B03A9EF626B962834E3 /* AppStore.swift */,
+				D492A1D0D9C29052E7FB9D17 /* GlobalHotkeyManager.swift */,
+				2EC309DEF27F03D84D1529B6 /* RadioAtlasApp.swift */,
+				9D37A90B1171F17157523C32 /* GlobeTextureRenderer.swift */,
+				FFC921D2ADE02EFDC1CEF374 /* SceneKitGlobeView.swift */,
+				0B2BBE9C8813130186B4E5B0 /* AirPlayPickerView.swift */,
+				3B9759D623824E1B98FA8AFE /* ControlsHelpView.swift */,
+				7AC65E1D3C1AE9B1E05AE300 /* MainView.swift */,
+				77C1922A5F979E8039349B07 /* MiniPlayerView.swift */,
+				119777EBF6AECBF66EF1AEA7 /* PlayerPanelView.swift */,
+				CD87A6E1423B6B9436832B3F /* SettingsView.swift */,
+				F4914458833CEC02ECDCEA1E /* SidebarView.swift */,
+				21B51F2F2FE6DDB15CBAD54B /* Theme.swift */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		295E5C87B91BC7E83A4334F9 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1C784A6FC877A85F5DEEBB52 /* GlobeMathTests.swift */,
+				8828589B7493487279D796FE /* PlaybackAndCacheTests.swift */,
+				31FD8D105445BF0F5BDE057F /* RadioBrowserTests.swift */,
+				AF69D8A3D6FA3D2B6F713EFD /* StateAndQueueTests.swift */,
+				0F8E8DA92BA7D69D438C7D82 /* StreamResolverAndValidatorTests.swift */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		E5914468A7AE3F814886A562 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 40CCE59A42757DFEF4651F66 /* RadioAtlasCore */;
+			targetProxy = 3EAD106BFB7EB0702A7ADAA9 /* PBXContainerItemProxy */;
+		};
+		398C94EC8C797875BEF3211A /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 40CCE59A42757DFEF4651F66 /* RadioAtlasCore */;
+			targetProxy = 3EAD106BFB7EB0702A7ADAA9 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		29F65E9897C5050AB41C6616 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ARCHS = "$(ARCHS_STANDARD)";
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_IDENTITY = "-";
+				COMBINE_HIDPI_IMAGES = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				SDKROOT = macosx;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+		EF11F27B0024B2C86AE00C05 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ARCHS = "$(ARCHS_STANDARD)";
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_IDENTITY = "-";
+				COMBINE_HIDPI_IMAGES = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				SDKROOT = macosx;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Release;
+		};
+		110FA62FBF51BE5FF0EE6B80 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				PRODUCT_NAME = RadioAtlasCore;
+				SWIFT_PACKAGE_NAME = RadioAtlasCore;
+			};
+			name = Debug;
+		};
+		C5B8009429413CA6E1CF4319 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				PRODUCT_NAME = RadioAtlasCore;
+				SWIFT_PACKAGE_NAME = RadioAtlasCore;
+			};
+			name = Release;
+		};
+		9D92EDB573FF67A00C0F13B8 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Radio Atlas";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.music";
+				INFOPLIST_KEY_NSAppTransportSecurity_NSAllowsArbitraryLoads = YES;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/../Frameworks";
+				PRODUCT_BUNDLE_IDENTIFIER = org.radioatlas.macos;
+				PRODUCT_NAME = RadioAtlas;
+			};
+			name = Debug;
+		};
+		4ABAEF9FD2965BCCB39823C6 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Radio Atlas";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.music";
+				INFOPLIST_KEY_NSAppTransportSecurity_NSAllowsArbitraryLoads = YES;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/../Frameworks";
+				PRODUCT_BUNDLE_IDENTIFIER = org.radioatlas.macos;
+				PRODUCT_NAME = RadioAtlas;
+			};
+			name = Release;
+		};
+		3F7B334691238A1431792C8E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				GENERATE_INFOPLIST_FILE = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = org.radioatlas.macos.tests;
+				PRODUCT_NAME = RadioAtlasCoreTests;
+			};
+			name = Debug;
+		};
+		4CEFB68DAC03CFC61FCB36C1 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				GENERATE_INFOPLIST_FILE = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = org.radioatlas.macos.tests;
+				PRODUCT_NAME = RadioAtlasCoreTests;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		6808E3E4D449DB4273C5B09E = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				29F65E9897C5050AB41C6616 /* Debug */,
+				EF11F27B0024B2C86AE00C05 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		8BC593850C5BF6CDAA9E0D35 = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				110FA62FBF51BE5FF0EE6B80 /* Debug */,
+				C5B8009429413CA6E1CF4319 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		E65D2217562CB2681441CBC5 = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				9D92EDB573FF67A00C0F13B8 /* Debug */,
+				4ABAEF9FD2965BCCB39823C6 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		B23D5772FB314F483F6C7DD9 = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3F7B334691238A1431792C8E /* Debug */,
+				4CEFB68DAC03CFC61FCB36C1 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 111162165FAAEFC4FC7E8A7B /* Project object */;
+}
